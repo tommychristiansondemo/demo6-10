@@ -1,0 +1,3 @@
+fastmcp
+schwab-py
+boto3

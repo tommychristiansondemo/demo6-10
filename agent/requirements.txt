@@ -1,0 +1,5 @@
+langchain
+langchain-mcp-adapters
+langchain-aws
+boto3
+python-dateutil
